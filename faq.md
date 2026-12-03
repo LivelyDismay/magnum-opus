@@ -452,6 +452,8 @@ Nothing.
 
 There's a mod in the list that prevents the removal of all your gear when entering power armor, which allows you to keep your general stats and buffs and whatnot. The trade-off is that entering power armor with headgeear equipped removes the voice filter. If you're that dead-set on having the filter, remove your headgear and then re-enter your power armor.
 
+[[Top]](#table-of-contents)
+
 ---
 
 ### Does Magnum Opus have Ultrawide Support?
