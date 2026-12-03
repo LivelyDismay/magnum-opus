@@ -40,6 +40,7 @@
 - [I'm having random freezes. What can I do?](#im-having-random-freezes-what-can-i-do)
 - [AI told me to do this to fix my issue. Should I do it?](#ai-told-me-to-do-this-to-fix-my-issue-should-i-do-it)
 - [There is something in my Overwrite folder and Mod Organizer 2 has a warning about it. What should I do?](#there-is-something-in-my-overwrite-folder-and-mod-organizer-2-has-a-warning-about-it-what-should-i-do)
+- [Power Armor removes the fancy voice filter. Can I get it back?](#power-armor-removes-the-fancy-voice-filter-can-i-get-it-back)
 - [Does Magnum Opus have Ultrawide Support?](#does-magnum-opus-have-ultrawide-support)
 - [I'm having problems downloading files in Wabbajack, how do I fix it?](#im-having-problems-downloading-files-in-wabbajack-how-do-i-fix-it)
 - [Any support for Linux?](#any-support-for-linux)
@@ -444,6 +445,12 @@ No, and I won't respond to any support queries that include such a statement. Go
 Nothing. 
 
 [[Top]](#table-of-contents)
+
+---
+
+### Power Armor removes the fancy voice filter. Can I get it back?
+
+There's a mod in the list that prevents the removal of all your gear when entering power armor, which allows you to keep your general stats and buffs and whatnot. The trade-off is that entering power armor with headgeear equipped removes the voice filter. If you're that dead-set on having the filter, remove your headgear and then re-enter your power armor.
 
 ---
 
