@@ -117,6 +117,8 @@ The only potentially problematic setting I've come across is for Screen Space Re
 
 Toggling any settings in the `Home` section requires you to restart the game before any changes take effect.
 
+You can press `F10` to toggle the performance overlay to see what's eating at your performance the most.
+
 [[Top]](#table-of-contents)
 
 ---
