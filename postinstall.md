@@ -65,6 +65,8 @@ The Nvidia app also really likes to "optimize" your games. It is terrible at doi
 
 If your game feels choppy and you think your hardware should be performing better, try swapping between Borderless Windowed and Full Screen (whichever one you're using now, try the other). It seems pretty random on which one works best for some people.
 
+You can also [adjust Community Shaders' settings.](https://github.com/LivelyDismay/magnum-opus/blob/main/faq.md#can-i-adjust-community-shaders-settings)
+
 [[Top]](#table-of-contents)
 
 ---
