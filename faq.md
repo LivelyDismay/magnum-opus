@@ -41,6 +41,7 @@
 - [AI told me to do this to fix my issue. Should I do it?](#ai-told-me-to-do-this-to-fix-my-issue-should-i-do-it)
 - [There is something in my Overwrite folder and Mod Organizer 2 has a warning about it. What should I do?](#there-is-something-in-my-overwrite-folder-and-mod-organizer-2-has-a-warning-about-it-what-should-i-do)
 - [Power Armor removes the fancy voice filter. Can I get it back?](#power-armor-removes-the-fancy-voice-filter-can-i-get-it-back)
+- [Weapons in my inventory screen look blurry. What should I do?](#weapons-in-my-inventory-screen-look-blurry-what-should-i-do)
 - [Does Magnum Opus have Ultrawide Support?](#does-magnum-opus-have-ultrawide-support)
 - [I'm having problems downloading files in Wabbajack, how do I fix it?](#im-having-problems-downloading-files-in-wabbajack-how-do-i-fix-it)
 - [Any support for Linux?](#any-support-for-linux)
@@ -453,6 +454,14 @@ Nothing.
 ### Power Armor removes the fancy voice filter. Can I get it back?
 
 There's a mod in the list that prevents the removal of all your gear when entering power armor, which allows you to keep your general stats and buffs and whatnot. The trade-off is that entering power armor with headgeear equipped removes the voice filter. If you're that dead-set on having the filter, remove your headgear and then re-enter your power armor.
+
+[[Top]](#table-of-contents)
+
+---
+
+### Weapons in my inventory screen look blurry. What should I do?
+
+You should learn to live with the fact that not everything can be perfect or meet your every expectation. Deal with shit that isn't game-breaking, or game-altering, or affecting you in any actual way, and leave me the hell alone. Seriously, are you just opening your inventory and staring at your guns and going, "Welp, better tab out to discord to whine about something, because this is all I have to contribute to society"? Because that's what it feels like.
 
 [[Top]](#table-of-contents)
 
