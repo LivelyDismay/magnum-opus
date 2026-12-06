@@ -4,6 +4,7 @@
 #### ⌨️ Controls & Keybinds
 - [Hotkeys?](#hotkeys)
 - [Controller support?!?](#controller-support)
+- [My input keeps switching from Controller to Keyboard. Can I turn that off?](#my-input-keeps-switching-from-controller-to-keyboard-can-i-turn-that-off)
 - [Can I adjust Community Shaders' settings?](#can-i-adjust-community-shaders-settings)
 - [This injury system is bullshit. Can I turn it off?](#this-injury-system-is-bullshit-can-i-turn-it-off)
 
@@ -105,6 +106,14 @@ If you're playing on a controller, your map probably doesn't work correctly. To 
 `uPipboyTargetWidth=876`
 
 Failing all that, open the MCM Config, go to Baka Fullscreen Pipboy, and disable the main option.
+
+[[Top]](#table-of-contents)
+
+---
+
+### My input keeps switching from Controller to Keyboard. Can I turn that off?
+
+Open `Addictol.toml` and change `bInputSwitch` to `false`.
 
 [[Top]](#table-of-contents)
 
